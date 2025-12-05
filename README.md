@@ -1,4 +1,4 @@
-# Path Loss Prediction (5G)
+# Site Specific Radio Propagation Loss Estimation
 
 A Streamlit app that trains and compares multiple classical and ensemble regression models to predict path loss (dB) using transmitter/receiver coordinates and environment features. This repository contains the Streamlit application, model training pipeline, and utilities to evaluate model performance (RMSE and R²).
 
